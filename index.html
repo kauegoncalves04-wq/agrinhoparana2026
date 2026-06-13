@@ -1,0 +1,1885 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Agrinho 2026: Agro forte, futuro sustentável - equilíbrio entre produção e meio ambiente no Paraná. Projeto educacional do Ensino Médio.">
+    <meta name="keywords" content="Agrinho, Paraná, agro sustentável, meio ambiente, produção agrícola, ILPF, tecnologia no campo">
+    <meta name="author" content="Estudantes do 1º Ano EM">
+    
+    <!-- Open Graph / Social Media -->
+    <meta property="og:title" content="Agrinho 2026 - Agro Forte, Futuro Sustentável">
+    <meta property="og:description" content="Equilíbrio entre produção e meio ambiente no cenário paranaense">
+    <meta property="og:type" content="website">
+    
+    <title>Agrinho 2026 | Agro Forte, Futuro Sustentável • Paraná</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        /* ====== CSS VARIABLES & THEME ====== */
+        :root {
+            /* Cores Principais */
+            --verde-primario: #1a5f23;
+            --verde-secundario: #2d7a35;
+            --verde-claro: #7cb342;
+            --verde-suave: #e8f5e9;
+            --marrom-terra: #5d4037;
+            --marrom-claro: #8d6e63;
+            --bege-fundo: #fafafa;
+            --branco: #ffffff;
+            --cinza-escuro: #1a1a1a;
+            --cinza-medio: #424242;
+            --cinza-claro: #757575;
+            --cinza-suave: #f5f5f5;
+            
+            /* Gradientes */
+            --gradiente-principal: linear-gradient(135deg, var(--verde-primario) 0%, var(--verde-secundario) 100%);
+            --gradiente-suave: linear-gradient(135deg, var(--verde-suave) 0%, #c8e6c9 100%);
+            --gradiente-destaque: linear-gradient(135deg, var(--verde-claro) 0%, #9ccc65 100%);
+            
+            /* Sombras */
+            --sombra-suave: 0 4px 20px rgba(0, 0, 0, 0.08);
+            --sombra-media: 0 8px 30px rgba(0, 0, 0, 0.12);
+            --sombra-forte: 0 20px 60px rgba(0, 0, 0, 0.15);
+            --sombra-hover: 0 12px 40px rgba(26, 95, 35, 0.25);
+            
+            /* Bordas */
+            --borda-suave: 1px solid rgba(0, 0, 0, 0.08);
+            --borda-destaque: 2px solid var(--verde-claro);
+            --borda-radius: 16px;
+            --borda-radius-lg: 24px;
+            
+            /* Transições */
+            --transicao-suave: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            --transicao-bounce: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            
+            /* Espaçamento */
+            --container-padding: clamp(1.5rem, 5vw, 3rem);
+            --section-spacing: clamp(3rem, 8vw, 6rem);
+            
+            /* Tipografia */
+            --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            --font-heading: 'Poppins', 'Inter', sans-serif;
+        }
+
+        /* ====== RESET & BASE ====== */
+        *, *::before, *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 100px;
+        }
+
+        body {
+            font-family: var(--font-body);
+            background-color: var(--bege-fundo);
+            color: var(--cinza-escuro);
+            line-height: 1.7;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        /* ====== UTILITIES ====== */
+        .container {
+            width: 100%;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 var(--container-padding);
+        }
+
+        .section {
+            padding: var(--section-spacing) 0;
+            position: relative;
+        }
+
+        .section-title {
+            font-family: var(--font-heading);
+            font-size: clamp(1.8rem, 4vw, 2.8rem);
+            font-weight: 700;
+            color: var(--verde-primario);
+            margin-bottom: 1.5rem;
+            position: relative;
+            display: inline-block;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 0;
+            width: 60%;
+            height: 4px;
+            background: var(--gradiente-destaque);
+            border-radius: 2px;
+            transition: var(--transicao-suave);
+        }
+
+        .section-subtitle {
+            font-size: 1.2rem;
+            color: var(--cinza-medio);
+            margin-bottom: 2.5rem;
+            max-width: 700px;
+            font-weight: 400;
+        }
+
+        .text-center { text-align: center; }
+        .text-gradient {
+            background: var(--gradiente-principal);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 14px 32px;
+            background: var(--gradiente-principal);
+            color: var(--branco);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1rem;
+            border-radius: 50px;
+            border: none;
+            cursor: pointer;
+            transition: var(--transicao-bounce);
+            box-shadow: var(--sombra-media);
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+        }
+
+        .btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+            transition: left 0.5s;
+            z-index: -1;
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--sombra-hover);
+        }
+
+        .btn:hover::before {
+            left: 100%;
+        }
+
+        .btn-outline {
+            background: transparent;
+            border: 2px solid var(--verde-primario);
+            color: var(--verde-primario);
+        }
+
+        .btn-outline:hover {
+            background: var(--verde-primario);
+            color: var(--branco);
+        }
+
+        .btn-large {
+            padding: 18px 40px;
+            font-size: 1.1rem;
+        }
+
+        /* ====== PRELOADER ====== */
+        #preloader {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: var(--branco);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 9999;
+            transition: opacity 0.5s, visibility 0.5s;
+        }
+
+        #preloader.hidden {
+            opacity: 0;
+            visibility: hidden;
+            pointer-events: none;
+        }
+
+        .loader {
+            width: 60px;
+            height: 60px;
+            border: 4px solid var(--verde-suave);
+            border-top: 4px solid var(--verde-primario);
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        /* ====== HEADER & NAVIGATION ====== */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            padding: 1rem 0;
+            transition: var(--transicao-suave);
+            background: transparent;
+        }
+
+        header.scrolled {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(20px);
+            box-shadow: var(--sombra-suave);
+            padding: 0.75rem 0;
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            font-family: var(--font-heading);
+            font-weight: 700;
+            font-size: 1.5rem;
+            color: var(--branco);
+            text-decoration: none;
+            transition: var(--transicao-suave);
+        }
+
+        header.scrolled .logo {
+            color: var(--verde-primario);
+        }
+
+        .logo-icon {
+            font-size: 1.8rem;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 0.5rem;
+            align-items: center;
+        }
+
+        .nav-link {
+            color: var(--branco);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.95rem;
+            padding: 10px 16px;
+            border-radius: 30px;
+            transition: var(--transicao-suave);
+            position: relative;
+            display: flex;
+            align-items: center;
+            gap: 0.4rem;
+        }
+
+        header.scrolled .nav-link {
+            color: var(--cinza-medio);
+        }
+
+        .nav-link:hover,
+        .nav-link.active {
+            background: rgba(255, 255, 255, 0.15);
+            color: var(--branco);
+        }
+
+        header.scrolled .nav-link:hover,
+        header.scrolled .nav-link.active {
+            background: var(--verde-suave);
+            color: var(--verde-primario);
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 50%;
+            width: 0;
+            height: 2px;
+            background: var(--verde-claro);
+            border-radius: 2px;
+            transition: var(--transicao-suave);
+            transform: translateX(-50%);
+        }
+
+        .nav-link.active::after {
+            width: 70%;
+        }
+
+        /* Mobile Menu Toggle */
+        .menu-toggle {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            cursor: pointer;
+            padding: 8px;
+            z-index: 1001;
+        }
+
+        .menu-toggle span {
+            width: 25px;
+            height: 3px;
+            background: var(--branco);
+            border-radius: 3px;
+            transition: var(--transicao-suave);
+        }
+
+        header.scrolled .menu-toggle span {
+            background: var(--verde-primario);
+        }
+
+        /* ====== HERO SECTION ====== */
+        #hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+            padding-top: 80px;
+            background: var(--gradiente-principal);
+        }
+
+        .hero-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: 
+                radial-gradient(ellipse at 20% 80%, rgba(124, 179, 66, 0.15) 0%, transparent 50%),
+                radial-gradient(ellipse at 80% 20%, rgba(45, 122, 53, 0.1) 0%, transparent 50%),
+                url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1920&q=80') center/cover no-repeat;
+            opacity: 0.15;
+            z-index: 1;
+        }
+
+        .hero-particles {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 2;
+            pointer-events: none;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 3;
+            max-width: 800px;
+            color: var(--branco);
+            animation: fadeInUp 1s ease-out;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(10px);
+            padding: 8px 20px;
+            border-radius: 30px;
+            font-size: 0.9rem;
+            font-weight: 500;
+            margin-bottom: 1.5rem;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            animation: fadeIn 0.8s ease-out 0.2s both;
+        }
+
+        .hero-title {
+            font-family: var(--font-heading);
+            font-size: clamp(2.5rem, 6vw, 4rem);
+            font-weight: 800;
+            line-height: 1.1;
+            margin-bottom: 1.5rem;
+            animation: fadeInUp 1s ease-out 0.3s both;
+        }
+
+        .hero-subtitle {
+            font-size: clamp(1.1rem, 2.5vw, 1.4rem);
+            opacity: 0.95;
+            margin-bottom: 2.5rem;
+            max-width: 650px;
+            animation: fadeInUp 1s ease-out 0.4s both;
+        }
+
+        .hero-cta {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            animation: fadeInUp 1s ease-out 0.5s both;
+        }
+
+        .hero-stats {
+            display: flex;
+            gap: 2rem;
+            margin-top: 4rem;
+            flex-wrap: wrap;
+        }
+
+        .stat-item {
+            text-align: center;
+            animation: fadeIn 0.8s ease-out both;
+        }
+
+        .stat-item:nth-child(1) { animation-delay: 0.6s; }
+        .stat-item:nth-child(2) { animation-delay: 0.7s; }
+        .stat-item:nth-child(3) { animation-delay: 0.8s; }
+
+        .stat-number {
+            font-family: var(--font-heading);
+            font-size: 2.5rem;
+            font-weight: 700;
+            display: block;
+            margin-bottom: 0.25rem;
+        }
+
+        .stat-label {
+            font-size: 0.95rem;
+            opacity: 0.9;
+        }
+
+        .scroll-indicator {
+            position: absolute;
+            bottom: 30px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.5rem;
+            color: var(--branco);
+            opacity: 0.8;
+            animation: bounce 2s infinite;
+            z-index: 3;
+            cursor: pointer;
+        }
+
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% { transform: translateX(-50%) translateY(0); }
+            40% { transform: translateX(-50%) translateY(-15px); }
+            60% { transform: translateX(-50%) translateY(-8px); }
+        }
+
+        .scroll-indicator i {
+            font-size: 1.5rem;
+        }
+
+        .scroll-indicator span {
+            font-size: 0.85rem;
+            font-weight: 500;
+        }
+
+        /* ====== SECTION STYLES ====== */
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .card {
+            background: var(--branco);
+            border-radius: var(--borda-radius);
+            padding: 2rem;
+            box-shadow: var(--sombra-suave);
+            transition: var(--transicao-bounce);
+            border: var(--borda-suave);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: var(--gradiente-destaque);
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform 0.4s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--sombra-hover);
+        }
+
+        .card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .card-icon {
+            width: 60px;
+            height: 60px;
+            background: var(--gradiente-suave);
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 1.25rem;
+            font-size: 1.5rem;
+            color: var(--verde-primario);
+        }
+
+        .card-title {
+            font-family: var(--font-heading);
+            font-size: 1.3rem;
+            font-weight: 600;
+            margin-bottom: 0.75rem;
+            color: var(--verde-primario);
+        }
+
+        .card-text {
+            color: var(--cinza-medio);
+            font-size: 0.95rem;
+        }
+
+        /* Feature Section */
+        .feature-section {
+            background: var(--branco);
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 3rem;
+            margin-top: 3rem;
+            align-items: center;
+        }
+
+        .feature-image {
+            position: relative;
+            border-radius: var(--borda-radius-lg);
+            overflow: hidden;
+            box-shadow: var(--sombra-forte);
+            aspect-ratio: 4/3;
+        }
+
+        .feature-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .feature-image:hover img {
+            transform: scale(1.05);
+        }
+
+        .feature-content h3 {
+            font-family: var(--font-heading);
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+            color: var(--verde-primario);
+        }
+
+        .feature-list {
+            list-style: none;
+            margin: 1.5rem 0;
+        }
+
+        .feature-list li {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.75rem;
+            margin-bottom: 1rem;
+            color: var(--cinza-medio);
+        }
+
+        .feature-list i {
+            color: var(--verde-claro);
+            font-size: 1.1rem;
+            margin-top: 4px;
+            flex-shrink: 0;
+        }
+
+        /* Stats Section */
+        .stats-section {
+            background: var(--gradiente-principal);
+            color: var(--branco);
+            text-align: center;
+        }
+
+        .stats-section .section-title {
+            color: var(--branco);
+        }
+
+        .stats-section .section-title::after {
+            background: var(--branco);
+            opacity: 0.3;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .stat-card {
+            padding: 2rem;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: var(--borda-radius);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            transition: var(--transicao-suave);
+        }
+
+        .stat-card:hover {
+            background: rgba(255, 255, 255, 0.15);
+            transform: translateY(-5px);
+        }
+
+        .stat-card .stat-number {
+            font-size: 3rem;
+            font-weight: 800;
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-card .stat-label {
+            font-size: 1.1rem;
+            opacity: 0.95;
+        }
+
+        /* Timeline Section */
+        .timeline {
+            position: relative;
+            max-width: 900px;
+            margin: 3rem auto 0;
+            padding-left: 30px;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 20px;
+            height: calc(100% - 20px);
+            width: 3px;
+            background: var(--gradiente-destaque);
+            border-radius: 3px;
+        }
+
+        .timeline-item {
+            position: relative;
+            padding-left: 40px;
+            padding-bottom: 2.5rem;
+            animation: fadeInUp 0.6s ease-out both;
+        }
+
+        .timeline-item:nth-child(1) { animation-delay: 0.1s; }
+        .timeline-item:nth-child(2) { animation-delay: 0.2s; }
+        .timeline-item:nth-child(3) { animation-delay: 0.3s; }
+        .timeline-item:nth-child(4) { animation-delay: 0.4s; }
+
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -7px;
+            top: 5px;
+            width: 18px;
+            height: 18px;
+            background: var(--verde-primario);
+            border: 3px solid var(--branco);
+            border-radius: 50%;
+            box-shadow: 0 0 0 4px var(--verde-suave);
+            transition: var(--transicao-suave);
+        }
+
+        .timeline-item:hover::before {
+            transform: scale(1.2);
+            box-shadow: 0 0 0 6px var(--verde-suave);
+        }
+
+        .timeline-dot {
+            position: absolute;
+            left: -32px;
+            top: 0;
+            width: 24px;
+            height: 24px;
+            background: var(--verde-claro);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--branco);
+            font-size: 0.7rem;
+            font-weight: 600;
+        }
+
+        .timeline-title {
+            font-family: var(--font-heading);
+            font-size: 1.3rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            color: var(--verde-primario);
+        }
+
+        .timeline-text {
+            color: var(--cinza-medio);
+            font-size: 0.95rem;
+        }
+
+        /* Quote Section */
+        .quote-section {
+            background: var(--gradiente-suave);
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .quote-section::before {
+            content: '"';
+            position: absolute;
+            top: -40px;
+            left: 50%;
+            transform: translateX(-50%);
+            font-family: var(--font-heading);
+            font-size: 20rem;
+            font-weight: 800;
+            color: rgba(26, 95, 35, 0.05);
+            line-height: 1;
+            z-index: 0;
+            pointer-events: none;
+        }
+
+        .quote-content {
+            position: relative;
+            z-index: 1;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .quote-text {
+            font-family: var(--font-heading);
+            font-size: clamp(1.3rem, 3vw, 1.8rem);
+            font-weight: 500;
+            font-style: italic;
+            color: var(--verde-primario);
+            margin-bottom: 1.5rem;
+            line-height: 1.5;
+        }
+
+        .quote-author {
+            font-weight: 600;
+            color: var(--marrom-terra);
+        }
+
+        .quote-role {
+            font-size: 0.9rem;
+            color: var(--cinza-claro);
+            display: block;
+            margin-top: 0.25rem;
+        }
+
+        /* CTA Section */
+        .cta-section {
+            background: var(--gradiente-principal);
+            color: var(--branco);
+            text-align: center;
+        }
+
+        .cta-content {
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .cta-title {
+            font-family: var(--font-heading);
+            font-size: clamp(1.8rem, 4vw, 2.5rem);
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+
+        .cta-text {
+            font-size: 1.1rem;
+            opacity: 0.95;
+            margin-bottom: 2rem;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn-white {
+            background: var(--branco);
+            color: var(--verde-primario);
+        }
+
+        .btn-white:hover {
+            background: var(--cinza-suave);
+            transform: translateY(-3px);
+        }
+
+        .btn-outline-white {
+            background: transparent;
+            border: 2px solid var(--branco);
+            color: var(--branco);
+        }
+
+        .btn-outline-white:hover {
+            background: var(--branco);
+            color: var(--verde-primario);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--cinza-escuro);
+            color: rgba(255, 255, 255, 0.85);
+            padding: 4rem 0 2rem;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 2.5rem;
+            margin-bottom: 3rem;
+        }
+
+        .footer-brand .logo {
+            color: var(--branco);
+            margin-bottom: 1rem;
+            font-size: 1.4rem;
+        }
+
+        .footer-brand p {
+            font-size: 0.95rem;
+            opacity: 0.9;
+            margin-bottom: 1.5rem;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 0.75rem;
+        }
+
+        .social-links a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            color: var(--branco);
+            text-decoration: none;
+            transition: var(--transicao-suave);
+            font-size: 1rem;
+        }
+
+        .social-links a:hover {
+            background: var(--verde-primario);
+            transform: translateY(-3px);
+        }
+
+        .footer-title {
+            font-family: var(--font-heading);
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: var(--branco);
+            margin-bottom: 1.25rem;
+            position: relative;
+            padding-bottom: 0.75rem;
+        }
+
+        .footer-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 40px;
+            height: 2px;
+            background: var(--verde-claro);
+            border-radius: 2px;
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 0.75rem;
+        }
+
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.8);
+            text-decoration: none;
+            transition: var(--transicao-suave);
+            font-size: 0.95rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .footer-links a:hover {
+            color: var(--verde-claro);
+            transform: translateX(4px);
+        }
+
+        .footer-links i {
+            font-size: 0.8rem;
+            opacity: 0.7;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+
+        .footer-bottom a {
+            color: var(--verde-claro);
+            text-decoration: none;
+        }
+
+        /* ====== BACK TO TOP ====== */
+        .back-to-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 50px;
+            height: 50px;
+            background: var(--gradiente-principal);
+            color: var(--branco);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            font-size: 1.2rem;
+            box-shadow: var(--sombra-media);
+            transition: var(--transicao-bounce);
+            opacity: 0;
+            visibility: hidden;
+            z-index: 999;
+            border: none;
+            cursor: pointer;
+        }
+
+        .back-to-top.visible {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .back-to-top:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--sombra-hover);
+        }
+
+        /* ====== ANIMATIONS ====== */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        .animate-float {
+            animation: float 3s ease-in-out infinite;
+        }
+
+        /* Scroll Reveal Animation */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* ====== RESPONSIVE DESIGN ====== */
+        @media (max-width: 1024px) {
+            :root {
+                --container-padding: clamp(1.25rem, 4vw, 2.5rem);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .menu-toggle {
+                display: flex;
+            }
+
+            .nav-menu {
+                position: fixed;
+                top: 80px;
+                left: -100%;
+                width: 100%;
+                height: calc(100vh - 80px);
+                background: var(--branco);
+                flex-direction: column;
+                padding: 2rem;
+                gap: 0.5rem;
+                transition: var(--transicao-suave);
+                box-shadow: var(--sombra-forte);
+                overflow-y: auto;
+            }
+
+            .nav-menu.active {
+                left: 0;
+            }
+
+            .nav-link {
+                color: var(--cinza-medio);
+                font-size: 1.1rem;
+                padding: 14px 20px;
+                width: 100%;
+                justify-content: center;
+            }
+
+            .nav-link:hover,
+            .nav-link.active {
+                background: var(--verde-suave);
+                color: var(--verde-primario);
+            }
+
+            .menu-toggle.active span:nth-child(1) {
+                transform: rotate(45deg) translate(5px, 5px);
+            }
+
+            .menu-toggle.active span:nth-child(2) {
+                opacity: 0;
+            }
+
+            .menu-toggle.active span:nth-child(3) {
+                transform: rotate(-45deg) translate(5px, -5px);
+            }
+
+            .hero-title {
+                font-size: clamp(2rem, 8vw, 3rem);
+            }
+
+            .hero-cta {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .hero-stats {
+                justify-content: center;
+            }
+
+            .feature-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .feature-image {
+                order: -1;
+            }
+
+            .timeline {
+                padding-left: 25px;
+            }
+
+            .timeline::before {
+                left: 2px;
+            }
+
+            .timeline-item {
+                padding-left: 35px;
+            }
+
+            .timeline-item::before {
+                left: -4px;
+            }
+
+            .timeline-dot {
+                left: -27px;
+            }
+
+            .cta-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .section {
+                padding: calc(var(--section-spacing) * 0.8) 0;
+            }
+
+            .section-title {
+                font-size: clamp(1.5rem, 5vw, 2.2rem);
+            }
+
+            .btn {
+                width: 100%;
+                justify-content: center;
+            }
+
+            .hero-stats {
+                gap: 1.5rem;
+            }
+
+            .stat-number {
+                font-size: 2rem;
+            }
+
+            .stat-label {
+                font-size: 0.9rem;
+            }
+
+            .card {
+                padding: 1.5rem;
+            }
+
+            .card-icon {
+                width: 50px;
+                height: 50px;
+                font-size: 1.3rem;
+            }
+        }
+
+        /* ====== ACCESSIBILITY ====== */
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+                scroll-behavior: auto !important;
+            }
+        }
+
+        /* Focus styles for keyboard navigation */
+        a:focus-visible,
+        button:focus-visible,
+        .nav-link:focus-visible {
+            outline: 3px solid var(--verde-claro);
+            outline-offset: 2px;
+            border-radius: 4px;
+        }
+
+        /* Skip link for accessibility */
+        .skip-link {
+            position: absolute;
+            top: -40px;
+            left: 0;
+            background: var(--verde-primario);
+            color: white;
+            padding: 8px 16px;
+            z-index: 10000;
+            transition: top 0.3s;
+        }
+
+        .skip-link:focus {
+            top: 0;
+        }
+    </style>
+</head>
+<body>
+    <!-- Skip Link for Accessibility -->
+    <a href="#main-content" class="skip-link">Pular para o conteúdo principal</a>
+
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader"></div>
+    </div>
+
+    <!-- Header & Navigation -->
+    <header id="header">
+        <div class="container nav-container">
+            <a href="#hero" class="logo">
+                <span class="logo-icon">🌱</span>
+                <span>Agrinho 2026</span>
+            </a>
+            
+            <nav>
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="#hero" class="nav-link active"><i class="fas fa-home"></i> Início</a></li>
+                    <li><a href="#agro-forte" class="nav-link"><i class="fas fa-tractor"></i> Agro Forte</a></li>
+                    <li><a href="#sustentavel" class="nav-link"><i class="fas fa-leaf"></i> Sustentável</a></li>
+                    <li><a href="#equilibrio" class="nav-link"><i class="fas fa-balance-scale"></i> Equilíbrio</a></li>
+                    <li><a href="#parana" class="nav-link"><i class="fas fa-map-marked-alt"></i> Paraná</a></li>
+                    <li><a href="#sobre" class="nav-link"><i class="fas fa-info-circle"></i> Sobre</a></li>
+                </ul>
+                <div class="menu-toggle" id="menu-toggle" aria-label="Alternar menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content">
+        <!-- Hero Section -->
+        <section id="hero">
+            <div class="hero-bg"></div>
+            <div class="hero-particles" id="particles"></div>
+            
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-badge">
+                        <i class="fas fa-seedling"></i>
+                        <span>Projeto Educacional • Ensino Médio</span>
+                    </div>
+                    
+                    <h1 class="hero-title">
+                        Agro <span class="text-gradient">Forte</span>,<br>
+                        Futuro <span class="text-gradient">Sustentável</span>
+                    </h1>
+                    
+                    <p class="hero-subtitle">
+                        Equilíbrio entre produção e meio ambiente no cenário paranaense. 
+                        Descubra como tecnologia e consciência ambiental transformam o campo.
+                    </p>
+                    
+                    <div class="hero-cta">
+                        <a href="#agro-forte" class="btn btn-large">
+                            <i class="fas fa-arrow-down"></i>
+                            Explorar Projeto
+                        </a>
+                        <a href="#sobre" class="btn btn-large btn-outline">
+                            <i class="fas fa-play-circle"></i>
+                            Nossa História
+                        </a>
+                    </div>
+                    
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="30">0</span>
+                            <span class="stat-label">% do PIB do PR</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="70">0</span>
+                            <span class="stat-label">% em Plantio Direto</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="1.5">0</span>
+                            <span class="stat-label">mi ha com ILPF</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <a href="#agro-forte" class="scroll-indicator" aria-label="Rolar para baixo">
+                <i class="fas fa-chevron-down"></i>
+                <span>Scroll</span>
+            </a>
+        </section>
+
+        <!-- Agro Forte Section -->
+        <section id="agro-forte" class="section">
+            <div class="container">
+                <h2 class="section-title reveal">🚜 Agro Forte</h2>
+                <p class="section-subtitle reveal">
+                    Produção agrícola com inovação tecnológica e eficiência sustentável
+                </p>
+                
+                <div class="feature-grid">
+                    <div class="feature-content reveal">
+                        <h3>Tecnologia que Transforma</h3>
+                        <p>O agronegócio paranaense é referência nacional em adoção de tecnologias que aumentam a produtividade enquanto reduzem impactos ambientais.</p>
+                        
+                        <ul class="feature-list">
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <span><strong>Agricultura de Precisão:</strong> GPS, drones e sensores IoT para aplicação otimizada de insumos</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <span><strong>Bioinsumos:</strong> Controle biológico de pragas reduzindo uso de agrotóxicos químicos</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <span><strong>Automação Inteligente:</strong> Tratores autônomos e colheitadeiras com IA para máxima eficiência</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <span><strong>Big Data no Campo:</strong> Análise de dados para previsão de safra e gestão de recursos</span>
+                            </li>
+                        </ul>
+                        
+                        <a href="#equilibrio" class="btn btn-outline">
+                            Ver Soluções <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                    
+                    <div class="feature-image reveal">
+                        <img src="https://images.unsplash.com/photo-1592419044706-3f59e1b2d80e?w=800&q=80" 
+                             alt="Tecnologia agrícola moderna no Paraná: drone sobrevoando lavoura de soja com sistema de agricultura de precisão"
+                             loading="lazy">
+                    </div>
+                </div>
+                
+                <div class="card-grid">
+                    <div class="card reveal">
+                        <div class="card-icon">
+                            <i class="fas fa-seedling"></i>
+                        </div>
+                        <h3 class="card-title">Soja Paranaense</h3>
+                        <p class="card-text">2º maior produtor do Brasil, com mais de 5,5 milhões de hectares cultivados com práticas de manejo sustentável e rastreabilidade.</p>
+                    </div>
+                    
+                    <div class="card reveal">
+                        <div class="card-icon">
+                            <i class="fas fa-cow"></i>
+                        </div>
+                        <h3 class="card-title">Pecuária Integrada</h3>
+                        <p class="card-text">Sistemas de integração lavoura-pecuária que melhoram o bem-estar animal, a qualidade do solo e a rentabilidade do produtor.</p>
+                    </div>
+                    
+                    <div class="card reveal">
+                        <div class="card-icon">
+                            <i class="fas fa-coffee"></i>
+                        </div>
+                        <h3 class="card-title">Café Sustentável</h3>
+                        <p class="card-text">Produção certificada no norte do Paraná, com sombreamento natural, conservação de nascentes e valorização do produtor familiar.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section class="section stats-section">
+            <div class="container">
+                <h2 class="section-title reveal">📊 Paraná em Números</h2>
+                <p class="section-subtitle reveal" style="color: rgba(255,255,255,0.9);">
+                    Dados que mostram a liderança do estado em agro sustentável
+                </p>
+                
+                <div class="stats-grid">
+                    <div class="stat-card reveal">
+                        <span class="stat-number" data-target="32">0</span>
+                        <span class="stat-label">Bilhões em exportações agro/ano</span>
+                    </div>
+                    <div class="stat-card reveal">
+                        <span class="stat-number" data-target="73">0</span>
+                        <span class="stat-label">% das lavouras em Plantio Direto</span>
+                    </div>
+                    <div class="stat-card reveal">
+                        <span class="stat-number" data-target="1200">0</span>
+                        <span class="stat-label">Cooperativas agro no estado</span>
+                    </div>
+                    <div class="stat-card reveal">
+                        <span class="stat-number" data-target="98">0</span>
+                        <span class="stat-label">% da energia renovável no campo</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sustentável Section -->
+        <section id="sustentavel" class="section feature-section">
+            <div class="container">
+                <h2 class="section-title reveal">🌿 Futuro Sustentável</h2>
+                <p class="section-subtitle reveal">
+                    Preservar recursos naturais para garantir produção para as próximas gerações
+                </p>
+                
+                <div class="feature-grid">
+                    <div class="feature-image reveal">
+                        <img src="https://images.unsplash.com/photo-1500964757637-c85e8a162699?w=800&q=80" 
+                             alt="Sistema de Integração Lavoura-Pecuária-Floresta (ILPF) no Paraná: árvores nativas, pasto e cultivo em harmonia"
+                             loading="lazy">
+                    </div>
+                    
+                    <div class="feature-content reveal">
+                        <h3>Práticas que Protegem o Planeta</h3>
+                        <p>Produzir alimentos para uma população crescente exige cuidar dos recursos que tornam a vida possível: solo fértil, água limpa e biodiversidade.</p>
+                        
+                        <ul class="feature-list">
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <span><strong>Plantio Direto:</strong> Palhada protege o solo, evita erosão e sequestra carbono da atmosfera</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <span><strong>Rotação de Culturas:</strong> Melhora a saúde do solo, quebra ciclos de pragas e reduz fertilizantes</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <span><strong>Proteção de Nascentes:</strong> Cercamento de APPs e recuperação de matas ciliares garantem água de qualidade</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <span><strong>Energia Renovável:</strong> Biogás de dejetos animais e painéis solares em propriedades rurais</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Equilíbrio / Timeline Section -->
+        <section id="equilibrio" class="section">
+            <div class="container">
+                <h2 class="section-title text-center reveal">⚖️ O Equilíbrio Perfeito</h2>
+                <p class="section-subtitle text-center reveal">
+                    Como produzir mais agredindo menos: soluções reais aplicadas no Paraná
+                </p>
+                
+                <div class="timeline">
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot">1</div>
+                        <h3 class="timeline-title">ILPF: Integração Inteligente</h3>
+                        <p class="timeline-text">Lavoura, pecuária e floresta convivem na mesma área, em rotação ou consórcio. Resultado: +30% de produtividade, solo protegido e renda diversificada.</p>
+                    </div>
+                    
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot">2</div>
+                        <h3 class="timeline-title">Certificações Verdes</h3>
+                        <p class="timeline-text">Selos como RTRS (Soja Responsável) e Carbon Neutral garantem que os produtos paranaenses atendem aos mais altos padrões de sustentabilidade global.</p>
+                    </div>
+                    
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot">3</div>
+                        <h3 class="timeline-title">Economia Circular</h3>
+                        <p class="timeline-text">Resíduos de uma atividade viram insumo para outra: palha vira biomassa, dejetos viram biogás, água é reutilizada. Nada se perde, tudo se transforma.</p>
+                    </div>
+                    
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot">4</div>
+                        <h3 class="timeline-title">Educação no Campo</h3>
+                        <p class="timeline-text">Programas como o Agrinho formam novas gerações conscientes, conectando estudantes à realidade do agro e inspirando carreiras sustentáveis.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quote Section -->
+        <section class="section quote-section">
+            <div class="container">
+                <div class="quote-content reveal">
+                    <p class="quote-text">
+                        "O verdadeiro legado do agronegócio não está apenas no que produzimos hoje, 
+                        mas na terra fértil, na água limpa e no clima estável que deixaremos 
+                        para as próximas gerações."
+                    </p>
+                    <span class="quote-author">Sistema FAEP/SENAR-PR</span>
+                    <span class="quote-role">Programa Agrinho • 2026</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Paraná Section -->
+        <section id="parana" class="section feature-section">
+            <div class="container">
+                <h2 class="section-title reveal">🗺️ Paraná: Nosso Orgulho</h2>
+                <p class="section-subtitle reveal">
+                    Um estado que mostra ao Brasil como unir produção e preservação
+                </p>
+                
+                <div class="card-grid">
+                    <div class="card reveal">
+                        <div class="card-icon">
+                            <i class="fas fa-handshake"></i>
+                        </div>
+                        <h3 class="card-title">Cooperativismo Forte</h3>
+                        <p class="card-text">Mais de 300 cooperativas integram pequenos e médios produtores, garantindo assistência técnica, comercialização justa e investimento em sustentabilidade.</p>
+                    </div>
+                    
+                    <div class="card reveal">
+                        <div class="card-icon">
+                            <i class="fas fa-flask"></i>
+                        </div>
+                        <h3 class="card-title">Pesquisa & Inovação</h3>
+                        <p class="card-text">IAPAR, Embrapa Soja e universidades públicas desenvolvem tecnologias adaptadas à realidade paranaense: cultivares resistentes, práticas de conservação e bioinsumos.</p>
+                    </div>
+                    
+                    <div class="card reveal">
+                        <div class="card-icon">
+                            <i class="fas fa-tint"></i>
+                        </div>
+                        <h3 class="card-title">Gestão da Água</h3>
+                        <p class="card-text">Programas estaduais de proteção de bacias hidrográficas e incentivo ao uso eficiente da irrigação garantem segurança hídrica para o agro e para a população.</p>
+                    </div>
+                </div>
+                
+                <div class="text-center" style="margin-top: 3rem;">
+                    <a href="https://www.agrinho.com.br" target="_blank" rel="noopener" class="btn btn-outline">
+                        <i class="fas fa-external-link-alt"></i>
+                        Conhecer o Agrinho Oficial
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="section cta-section">
+            <div class="container">
+                <div class="cta-content reveal">
+                    <h2 class="cta-title">🌱 Faça Parte Dessa Transformação</h2>
+                    <p class="cta-text">
+                        Como estudante, você é protagonista do futuro sustentável. 
+                        Pesquise, compartilhe conhecimento e inspire mudanças na sua comunidade.
+                    </p>
+                    <div class="cta-buttons">
+                        <a href="#sobre" class="btn btn-large btn-white">
+                            <i class="fas fa-user-graduate"></i>
+                            Nosso Projeto
+                        </a>
+                        <a href="https://www.embrapa.br" target="_blank" rel="noopener" class="btn btn-large btn-outline-white">
+                            <i class="fas fa-book"></i>
+                            Fontes Confiáveis
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sobre Section -->
+        <section id="sobre" class="section">
+            <div class="container">
+                <h2 class="section-title reveal">📋 Sobre Este Projeto</h2>
+                <p class="section-subtitle reveal">
+                    Desenvolvido por estudantes do 1º Ano do Ensino Médio para o concurso Agrinho 2026
+                </p>
+                
+                <div class="feature-grid">
+                    <div class="feature-content reveal">
+                        <h3>Identificação do Grupo</h3>
+                        <ul class="feature-list">
+                            <li><i class="fas fa-user-graduate"></i> <strong>Alunos:</strong> [Seu Nome] e [Integrantes]</li>
+                            <li><i class="fas fa-school"></i> <strong>Escola:</strong> [Nome da Escola]</li>
+                            <li><i class="fas fa-map-marker-alt"></i> <strong>Cidade:</strong> [Sua Cidade] - Paraná</li>
+                            <li><i class="fas fa-chalkboard-teacher"></i> <strong>Orientador:</strong> [Nome do Professor]</li>
+                            <li><i class="fas fa-calendar-check"></i> <strong>Ano:</strong> 2026 • 1º Ano EM</li>
+                        </ul>
+                        
+                        <h3 style="margin-top: 2rem;">Fontes Pesquisadas</h3>
+                        <ul class="feature-list">
+                            <li><i class="fas fa-link"></i> <a href="https://www.embrapa.br" target="_blank" rel="noopener">Embrapa</a> - Pesquisa Agropecuária</li>
+                            <li><i class="fas fa-link"></i> <a href="https://www.iapar.br" target="_blank" rel="noopener">IAPAR</a> - Instituto Agronômico do PR</li>
+                            <li><i class="fas fa-link"></i> <a href="https://www.agricultura.pr.gov.br" target="_blank" rel="noopener">SEAB-PR</a> - Secretaria da Agricultura</li>
+                            <li><i class="fas fa-link"></i> <a href="https://www.faep.org.br" target="_blank" rel="noopener">Sistema FAEP/SENAR-PR</a></li>
+                            <li><i class="fas fa-link"></i> <a href="https://www.ipardes.pr.gov.br" target="_blank" rel="noopener">IPARDES</a> - Dados Econômicos</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="feature-image reveal">
+                        <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=800&q=80" 
+                             alt="Estudantes do Ensino Médio em atividade educacional sobre agro e sustentabilidade"
+                             loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#hero" class="logo">
+                        <span class="logo-icon">🌱</span>
+                        <span>Agrinho 2026</span>
+                    </a>
+                    <p>Projeto educacional desenvolvido por estudantes do Ensino Médio do Paraná, alinhado aos Objetivos de Desenvolvimento Sustentável da ONU.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="footer-title">Navegação</h3>
+                    <ul class="footer-links">
+                        <li><a href="#hero"><i class="fas fa-chevron-right"></i> Início</a></li>
+                        <li><a href="#agro-forte"><i class="fas fa-chevron-right"></i> Agro Forte</a></li>
+                        <li><a href="#sustentavel"><i class="fas fa-chevron-right"></i> Sustentável</a></li>
+                        <li><a href="#equilibrio"><i class="fas fa-chevron-right"></i> Equilíbrio</a></li>
+                        <li><a href="#parana"><i class="fas fa-chevron-right"></i> Paraná</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="footer-title">Recursos</h3>
+                    <ul class="footer-links">
+                        <li><a href="https://www.agrinho.com.br" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i> Site Oficial Agrinho</a></li>
+                        <li><a href="https://www.embrapa.br/temas/agricultura-sustentavel" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i> Embrapa Sustentável</a></li>
+                        <li><a href="https://odsbrasil.gov.br" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i> ODS Brasil</a></li>
+                        <li><a href="#sobre"><i class="fas fa-file-alt"></i> Referências Bibliográficas</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="footer-title">Contato</h3>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-envelope"></i> agrinho@faep.org.br</li>
+                        <li><i class="fas fa-globe"></i> www.agrinho.com.br</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Curitiba - Paraná, Brasil</li>
+                    </ul>
+                    <p style="margin-top: 1rem; font-size: 0.9rem; opacity: 0.9;">
+                        <i class="fas fa-info-circle"></i> Site desenvolvido com fins educacionais
+                    </p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Projeto Agrinho • Escola [Nome] • [Cidade/PR]</p>
+                <p style="margin-top: 0.5rem;">
+                    Desenvolvido com <i class="fas fa-heart" style="color: #e53e3e;"></i> para o futuro sustentável do agro paranaense
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Voltar ao topo">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- JavaScript -->
+    <script>
+        // ====== PRELOADER ======
+        window.addEventListener('load', () => {
+            const preloader = document.getElementById('preloader');
+            setTimeout(() => {
+                preloader.classList.add('hidden');
+            }, 800);
+        });
+
+        // ====== MOBILE MENU TOGGLE ======
+        const menuToggle = document.getElementById('menu-toggle');
+        const navMenu = document.getElementById('nav-menu');
+        
+        menuToggle.addEventListener('click', () => {
+            menuToggle.classList.toggle('active');
+            navMenu.classList.toggle('active');
+            document.body.style.overflow = navMenu.classList.contains('active') ? 'hidden' : '';
+        });
+
+        // Close mobile menu when clicking a link
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                menuToggle.classList.remove('active');
+                navMenu.classList.remove('active');
+                document.body.style.overflow = '';
+            });
+        });
+
+        // ====== HEADER SCROLL EFFECT ======
+        const header = document.getElementById('header');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 100) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        // ====== ACTIVE NAV LINK ON SCROLL ======
+        const sections = document.querySelectorAll('section');
+        const navLinks = document.querySelectorAll('.nav-link');
+
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop - 150;
+                if (pageYOffset >= sectionTop) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href').substring(1) === current) {
+                    link.classList.add('active');
+                }
+            });
+        });
+
+        // ====== SCROLL REVEAL ANIMATION ======
+        const revealElements = document.querySelectorAll('.reveal');
+
+        const revealOnScroll = () => {
+            const windowHeight = window.innerHeight;
+            const elementVisible = 150;
+
+            revealElements.forEach(element => {
+                const elementTop = element.getBoundingClientRect().top;
+                if (elementTop < windowHeight - elementVisible) {
+                    element.classList.add('active');
+                }
+            });
+        };
+
+        window.addEventListener('scroll', revealOnScroll);
+        window.addEventListener('load', revealOnScroll);
+
+        // ====== COUNTER ANIMATION ======
+        const animateCounters = () => {
+            const counters = document.querySelectorAll('.stat-number');
+            
+            counters.forEach(counter => {
+                const target = +counter.getAttribute('data-target');
+                const duration = 2000; // 2 seconds
+                const increment = target / (duration / 16); // 60fps
+                let current = 0;
+                
+                const updateCounter = () => {
+                    current += increment;
+                    if (current < target) {
+                        counter.textContent = Math.ceil(current) + (target > 100 ? '+' : '');
+                        requestAnimationFrame(updateCounter);
+                    } else {
+                        counter.textContent = target + (target >= 100 ? '+' : (target % 1 !== 0 ? '' : ''));
+                        // Format decimal numbers
+                        if (target % 1 !== 0) {
+                            counter.textContent = target.toFixed(1);
+                        }
+                    }
+                };
+                
+                // Start animation when element is visible
+                const observer = new IntersectionObserver((entries) => {
+                    if (entries[0].isIntersecting) {
+                        updateCounter();
+                        observer.disconnect();
+                    }
+                }, { threshold: 0.5 });
+                
+                observer.observe(counter);
+            });
+        };
+
+        // Initialize counters
+        animateCounters();
+
+        // ====== BACK TO TOP BUTTON ======
+        const backToTop = document.getElementById('backToTop');
+
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 500) {
+                backToTop.classList.add('visible');
+            } else {
+                backToTop.classList.remove('visible');
+            }
+        });
+
+        backToTop.addEventListener('click', (e) => {
+            e.preventDefault();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        // ====== SMOOTH SCROLL FOR ANCHOR LINKS ======
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    const headerOffset = 100;
+                    const elementPosition = target.getBoundingClientRect().top;
+                    const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+
+                    window.scrollTo({
+                        top: offsetPosition,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // ====== PARTICLES EFFECT (SIMPLIFIED) ======
+        const particlesContainer = document.getElementById('particles');
+        
+        if (particlesContainer && window.innerWidth > 768) {
+            const particleCount = 20;
+            
+            for (let i = 0; i < particleCount; i++) {
+                const particle = document.createElement('div');
+                particle.style.cssText = `
+                    position: absolute;
+                    width: ${Math.random() * 4 + 2}px;
+                    height: ${Math.random() * 4 + 2}px;
+                    background: rgba(255, 255, 255, ${Math.random() * 0.5 + 0.2});
+                    border-radius: 50%;
+                    top: ${Math.random() * 100}%;
+                    left: ${Math.random() * 100}%;
+                    animation: float ${Math.random() * 3 + 2}s ease-in-out infinite;
+                    animation-delay: ${Math.random() * 2}s;
+                `;
+                particlesContainer.appendChild(particle);
+            }
+        }
+
+        // ====== ACCESSIBILITY: KEYBOARD NAVIGATION ======
+        document.addEventListener('keydown', (e) => {
+            // Close mobile menu with Escape key
+            if (e.key === 'Escape' && navMenu.classList.contains('active')) {
+                menuToggle.classList.remove('active');
+                navMenu.classList.remove('active');
+                document.body.style.overflow = '';
+                menuToggle.focus();
+            }
+        });
+
+        // ====== PERFORMANCE: LAZY LOADING FOR IMAGES ======
+        // Native lazy loading is already applied via loading="lazy" attribute
+        // This is a fallback for older browsers
+        if ('loading' in HTMLImageElement.prototype === false) {
+            const images = document.querySelectorAll('img[loading="lazy"]');
+            images.forEach(img => {
+                img.src = img.dataset.src;
+            });
+        }
+
+        // ====== CONSOLE MESSAGE ======
+        console.log(
+            '%c🌱 Agrinho 2026%c\n\nProjeto desenvolvido com ❤️ por estudantes do Ensino Médio do Paraná\nTema: "Agro forte, futuro sustentável: equilíbrio entre produção e meio ambiente"\n\n✨ Dica: Este site é 100% responsivo e acessível!',
+            'font-size: 16px; font-weight: bold; color: #2d7a35;',
+            'font-size: 12px; color: #666;'
+        );
+    </script>
+</body>
+</html>
